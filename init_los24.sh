@@ -38,7 +38,7 @@ cd hardware/ril/
 cd $current_dir
 
 cd system/sepolicy
-  git fetch "https://github.com/Professor-Berni/android_system_sepolicy" lineage-24.0 && git cherry-pick eb318148f7d0ba59530c816ad4d39974fae73297
+  git fetch "https://github.com/Professor-Berni/android_system_sepolicy" lineage-24.0 && git cherry-pick 0d57dc6004a77fd9e15c8f4def901ce7d0b8f4e7^..deee6c40edd207ca342bc1130901151e2d5c2fd8
 cd $current_dir
 
 cd vendor/lineage/
